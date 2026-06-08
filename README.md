@@ -1,7 +1,14 @@
+<!-- KEEP IN PARITY — edit BOTH jkaindl/.profile (Codeberg) AND johannes-kaindl/johannes-kaindl (GitHub). assets/kuro-hero.webp must exist in both repos. -->
+<div align="center">
+<a href="https://jkaindl.codeberg.page/kuro-screensaver/"><img src="assets/kuro-hero.webp" width="480" alt="Kuro-screensaver — five seeded retro-CRT scenes self-organizing on a dark canvas; click for the live demo"></a>
+</div>
+
 ## I build living, self-organizing things
 
 How order arises from *traces*, not consensus, is the one question behind
 everything I make — across code, art, and theory.
+
+*traces · self-organizing · local-first · AGPL · runs on your machine*
 
 ### Generative art & music
 - [**Physarum**](https://codeberg.org/jkaindl/physarum) — multi-species
