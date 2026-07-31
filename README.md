@@ -1,9 +1,10 @@
-<!-- KEEP IN PARITY — edit BOTH jkaindl/.profile (Codeberg) AND johannes-kaindl/johannes-kaindl (GitHub).
-     Content stays identical; ONLY the repo links differ: this file points at github.com,
-     the Codeberg twin points at codeberg.org. App Store, uplink and Pages links are the same in both.
+<!-- KEEP IN PARITY — edit BOTH jkaindl/.profile (the forge profile) AND
+     johannes-kaindl/johannes-kaindl (GitHub). Since the Codeberg exit (2026-07-30) the
+     repo links in BOTH files point at git.jkaindl.de; only the hosting location of the
+     file itself differs. App Store, uplink and Pages links are the same in both.
      assets/kuro-hero.webp must exist in both repos. -->
 <div align="center">
-<a href="https://jkaindl.codeberg.page/kuro-screensaver/"><img src="assets/kuro-hero.webp" width="480" alt="Kuro-screensaver — five seeded retro-CRT scenes self-organizing on a dark canvas; click for the live demo"></a>
+<a href="https://pages.jkaindl.de/kuro-screensaver/"><img src="assets/kuro-hero.webp" width="480" alt="Kuro-screensaver — five seeded retro-CRT scenes self-organizing on a dark canvas; click for the live demo"></a>
 </div>
 
 ## I build living, self-organizing things
@@ -95,6 +96,6 @@ same principle again.
 
 ---
 
-**Codeberg (home):** [codeberg.org/jkaindl](https://codeberg.org/jkaindl) ·
+**Forge (home):** [git.jkaindl.de/jkaindl](https://git.jkaindl.de/jkaindl) ·
 **Email:** code@jkaindl.de · ☕ [Liberapay](https://liberapay.com/jkaindl)
 </content>
