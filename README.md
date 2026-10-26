@@ -28,64 +28,64 @@ Free, no accounts, no tracking — the same engines as the repos below, native.
   slime-mold simulation in WebGPU. Slime mold is the textbook case of
   *stigmergy*: agents coordinating through the traces they leave, with no
   central plan. The aesthetic *is* the idea.
-  [Background](https://uplink.jkaindl.de/physarum)
+  [Background](https://jkaindl.de/uplink/physarum/)
 - [**kuro-screensaver**](https://github.com/johannes-kaindl/kuro-screensaver) —
   standalone retro-CRT 3D screensaver, five seeded procedural scenes.
-  [Background](https://uplink.jkaindl.de/kuro-screensaver)
+  [Background](https://jkaindl.de/uplink/kuro-screensaver/)
 - [**synthwave-surfer**](https://github.com/johannes-kaindl/synthwave-surfer) —
   deterministic generative synthwave: pick a genre engine and a seed, get a
   full arrangement.
-  [Background](https://uplink.jkaindl.de/synthwave-surfer)
+  [Background](https://jkaindl.de/uplink/synthwave-surfer/)
 
 ### 3D / Gaussian splats
 - [**Autosplat**](https://github.com/johannes-kaindl/autosplat) — video → interactive
   3D Gaussian splat, automated and local on Apple Silicon; ships with a static
   viewer PWA to orbit or walk through the result.
-  [Background](https://uplink.jkaindl.de/autosplat)
+  [Background](https://jkaindl.de/uplink/autosplat/)
 
 ### Obsidian plugins
 Local-first tools for the notes app I live in — nothing leaves your machine.
 
 - [**json-editor**](https://github.com/johannes-kaindl/json-editor) — view and edit
   JSON files with a Tree/Source toggle.
-  [Background](https://uplink.jkaindl.de/json-editor)
+  [Background](https://jkaindl.de/uplink/json-editor/)
 - [**vault-rag**](https://github.com/johannes-kaindl/vault-rag) — offline retrieval
   over your vault: related notes, semantic search, grounded chat with a local LLM.
-  [Background](https://uplink.jkaindl.de/vault-rag)
+  [Background](https://jkaindl.de/uplink/vault-rag/)
 - [**vault-crews**](https://github.com/johannes-kaindl/vault-crews) — run autonomous
   local LLM agent teams on your vault via LM Studio.
-  [Background](https://uplink.jkaindl.de/vault-crews)
+  [Background](https://jkaindl.de/uplink/vault-crews/)
 - [**slide-deck**](https://github.com/johannes-kaindl/slide-deck) — turn a Markdown
   note into a slide deck, export to PDF or PNG series, with live readability checks.
 - [**letterhead**](https://github.com/johannes-kaindl/obsidian-letterhead) — business
   letters (DIN 5008 or modern) from note frontmatter, exported to PDF via the
   print dialog. Works on desktop and iPhone.
-  [Background](https://uplink.jkaindl.de/letterhead)
+  [Background](https://jkaindl.de/uplink/letterhead/)
 - [**paperize**](https://github.com/johannes-kaindl/obsidian-paperize) — export the
   active note as a clean, text-selectable vector PDF. Desktop, iPhone and iPad.
 - [**image-to-markdown**](https://github.com/johannes-kaindl/image-to-markdown) —
   transcribe a note's images to Markdown with a local vision LLM, non-destructively.
-  [Background](https://uplink.jkaindl.de/image-to-markdown)
+  [Background](https://jkaindl.de/uplink/image-to-markdown/)
 - [**yijing-oracle**](https://github.com/johannes-kaindl/yijing-oracle) — cast the I
   Ching in your vault: three-coin oracle with Wilhelm hexagram texts, readings
   saved as notes.
 - [**kuro**](https://github.com/johannes-kaindl/kuro) — Neo-Gothic, Post-Cyberpunk,
   CRT-Phosphor theme: Twelve Signals palette, four Aspects.
-  [Background](https://uplink.jkaindl.de/kuro)
+  [Background](https://jkaindl.de/uplink/kuro/)
 
 ### Local-first tools & apps
 - [**podcast-to-youtube**](https://github.com/johannes-kaindl/podcast-to-youtube) —
   podcast audio → YouTube video, automated and local.
-  [Background](https://uplink.jkaindl.de/podcast-to-youtube)
+  [Background](https://jkaindl.de/uplink/podcast-to-youtube/)
 - [**Yijing**](https://github.com/johannes-kaindl/Yijing) — I-Ching oracle with
   optional AI interpretation via a local LLM. Static site, plus native apps.
-  [Background](https://uplink.jkaindl.de/yijing)
+  [Background](https://jkaindl.de/uplink/yijing/)
 - [**NeuroVIM**](https://github.com/johannes-kaindl/NeuroVIM) — learn Vim disguised as
   a cyberpunk spy thriller; an AI handler hands you missions. One codebase, two
   ways to play: as a [web app and desktop
   build](https://github.com/johannes-kaindl/NeuroVIM), or [inside your
   vault](https://github.com/johannes-kaindl/neurovim-obsidian).
-  [Background](https://uplink.jkaindl.de/neurovim)
+  [Background](https://jkaindl.de/uplink/neurovim/)
 
 Everything is built to run on your machine, not someone's cloud. Open source,
 **AGPL** — traces contributed to the commons should stay in the commons.
